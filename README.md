@@ -1,14 +1,154 @@
-## Hi there 👋
-# About Me 
-Im a student, currently in my 2nd year of BS Cyber Security Program. I stepped into this specific domain within Computer science to explore the intersection of technology and humanbehavior. As AI continues to evolve, so do the threats so I aim to protect people, digital infrastructure from emerging threats in AI era. I actively learn new things to keep my passion alive.
-# My Academic Interests 📖
-Reaserch about the topics of CyberSecurity Domain
-# Skills reflecting my Personality 🧍‍♀️
-Team Management,
-Leadership Qualities,
-Punctuality and
-Responsible apprach towards my work
-# Academic leanings and Skills 
-C++, Java
-python (Beginner)
-MS Word, Excel, powerpoint
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        BANNER                                  ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=210&section=header&text=Umme%20Farwa&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=Blue%20Team%20%7C%20Threat%20Detection%20%7C%20Incident%20Response%20%7C%20Digital%20Forensics&descSize=17&descAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Umme-Farwaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=BS+Cybersecurity+Student+%40+HITEC+University;Blue+Team+%7C+Threat+Detection+%7C+Incident+Response;Secure+Coding+%7C+Digital+Forensics;Learning+by+building%2C+then+documenting+it" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://umme-farwaa.github.io"><img src="https://img.shields.io/badge/Portfolio-0a0e14?style=for-the-badge&logo=githubpages&logoColor=58a6ff" /></a>
+  <a href="https://www.linkedin.com/in/umme-farwaa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ufarwa624@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Wah_Cantt,_Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" />
+</p>
+
+<!-- ╔═══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        ABOUT                                   ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;🧠&nbsp; About Me
+
+```yaml
+Status:       BS Cybersecurity, HITEC University (2024–2028)
+Focus:        Blue Team — Threat Detection · Incident Response · Digital Forensics
+Interests:    Secure Coding · Packet Analysis · Penetration Testing
+Internships:  CodeAlpha (Cyber Security)
+Now:          Building security projects · Open to opportunities
+Location:     Wah Cantt, Pakistan
+Mindset:      "Learn it, build it, document it."
+```
+
+I'm a **second-year BS Cybersecurity student** at HITEC University, interested in both **offensive and defensive security** — threat detection, incident response, digital forensics, and secure coding. I'm most drawn to **SOC / Blue Team** work: detection, monitoring, and understanding how attacks look from the defender's seat. Everything I build, I plan to document as a public project with its methodology and findings.
+
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        FOCUS                                   ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;🎯&nbsp; What I'm Working On
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🛡️&nbsp; Defensive Security</b>
+      <br><br>
+      • Threat detection &amp; log analysis<br>
+      • Incident response basics<br>
+      • Digital forensics
+    </td>
+    <td width="50%" valign="top">
+      <b>🔎&nbsp; Offensive Security</b>
+      <br><br>
+      • Web app security (OWASP)<br>
+      • Reconnaissance &amp; scanning<br>
+      • Vulnerability basics
+    </td>
+  </tr>
+  <tr>
+    <td height="24"></td>
+    <td height="24"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧰&nbsp; Methodology</b>
+      <br><br>
+      • Secure code review<br>
+      • Professional report writing<br>
+      • Networking fundamentals
+    </td>
+    <td width="50%" valign="top">
+      <b>💻&nbsp; Building</b>
+      <br><br>
+      • Python security tooling<br>
+      • Kali / VirtualBox labs<br>
+      • Linux &amp; C++ proficiency
+    </td>
+  </tr>
+</table>
+
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        STACK                                   ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;⚙️&nbsp; Tech Stack
+
+**Languages & Core**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,bash,mysql,git&perline=10" height="46" />
+</p>
+
+**Security & Systems**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,linux,windows,vscode&perline=10" height="46" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scapy-2C5BB4?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snort_/_Suricata-D71920?style=flat-square&logo=snort&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bandit-262626?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+</p>
+
+<!-- ╔═══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        BUILDING                                ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;🚧&nbsp; Currently Building
+
+> Hands-on projects from my CodeAlpha Cyber Security Internship — each will be documented here as I complete it.
+
+- **🔌 Network Packet Sniffer** — a Python/Scapy tool to capture and analyze live traffic *(in progress)*
+- **🎣 Phishing Awareness Training Module** — an interactive, web-based awareness module *(planned)*
+- **🧾 Secure Code Review** — static (Bandit) + manual review of a Flask app *(planned)*
+- **📡 Network IDS** — detection rules with Snort / Suricata *(planned)*
+
+<sub>Repositories and write-ups will appear here and in the Featured section as each task is finished.</sub>
+
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        STATS                                   ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;📊&nbsp; GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Umme-Farwaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umme-Farwaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+</p>
+
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
+<!-- ║                        CERTS                                   ║ -->
+<!-- ╚════════════════════════════════════════════════════════════╝ -->
+
+## &nbsp;🏅&nbsp; Certifications
+
+- **CCNA: Introduction to Networks** — Cisco Networking Academy &nbsp;·&nbsp; <!-- add her Credly verify link --> [Verify ↗](#)
+
+---
+
+<h3 align="center"><i>"Curiosity is where every defender starts." 🔒</i></h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0d1117&height=120&section=footer" width="100%" />
+</p>
