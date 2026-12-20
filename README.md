@@ -126,7 +126,7 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, interested i
 - **📡 Network IDS** — detection rules with Snort / Suricata *(planned)*
 - **🤖 [Artificial Intelligence Labs](https://github.com/Umme-Farwaa/AI-LABS)** — Python lab work from my HITEC AI course *(coursework)*
 
-<sub>Repositories and write-ups will appear here and in the Featured section as each task is finished.</sub>
+<sub>Each project links to its repository and write-up as it's completed. More on my [portfolio](https://umme-farwaa.github.io).</sub>
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        STATS                                   ║ -->
@@ -146,7 +146,7 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, interested i
 
 ## &nbsp;🏅&nbsp; Certifications
 
-- **CCNA: Introduction to Networks** — Cisco Networking Academy &nbsp;·&nbsp; <!-- add her Credly verify link --> [Verify ↗](#)
+- **CCNA: Introduction to Networks** — Cisco Networking Academy
 
 ---
 
