@@ -119,6 +119,7 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, interested i
 
 > Hands-on security projects, each documented with its methodology and findings as it's completed.
 
+- **📱 [App Rating Prediction: ML Pipeline](https://github.com/Umme-Farwaa/App-Rating-Prediction-ML)** — end-to-end scikit-learn pipeline on 10,000+ Google Play apps; Random Forest best at MAE 0.31 *(completed, team project)*
 - **🔌 Network Packet Sniffer** — a Python/Scapy tool to capture and analyze live traffic *(in progress)*
 - **🎣 Phishing Awareness Training Module** — an interactive, web-based awareness module *(planned)*
 - **🧾 Secure Code Review** — static (Bandit) + manual review of a Flask app *(planned)*
