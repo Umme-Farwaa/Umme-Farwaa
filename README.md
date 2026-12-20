@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/Wah_Cantt,_Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" />
 </p>
 
-<!-- ╔═══════════════════════════════════════════════════════════════╗ -->
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        ABOUT                                   ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
@@ -29,7 +29,8 @@
 Status:       BS Cybersecurity, HITEC University (2024–2028)
 Focus:        Blue Team — Threat Detection · Incident Response · Digital Forensics
 Interests:    Secure Coding · Packet Analysis · Penetration Testing
-Internships:  CodeAlpha (Cyber Security)
+Foundation:   Networking (CCNA ITN) · Python · Linux
+Experience:   Hands-on labs · internship projects · HITEC coursework
 Now:          Building security projects · Open to opportunities
 Location:     Wah Cantt, Pakistan
 Mindset:      "Learn it, build it, document it."
@@ -110,18 +111,19 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, interested i
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
 </p>
 
-<!-- ╔═══════════════════════════════════════════════════════════════╗ -->
+<!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        BUILDING                                ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
-## &nbsp;🚧&nbsp; Currently Building
+## &nbsp;🧩&nbsp; Projects
 
-> Hands-on projects from my CodeAlpha Cyber Security Internship — each will be documented here as I complete it.
+> Hands-on security projects, each documented with its methodology and findings as it's completed.
 
 - **🔌 Network Packet Sniffer** — a Python/Scapy tool to capture and analyze live traffic *(in progress)*
 - **🎣 Phishing Awareness Training Module** — an interactive, web-based awareness module *(planned)*
 - **🧾 Secure Code Review** — static (Bandit) + manual review of a Flask app *(planned)*
 - **📡 Network IDS** — detection rules with Snort / Suricata *(planned)*
+- **🤖 [Artificial Intelligence Labs](https://github.com/Umme-Farwaa/AI-LABS)** — Python lab work from my HITEC AI course *(coursework)*
 
 <sub>Repositories and write-ups will appear here and in the Featured section as each task is finished.</sub>
 
@@ -139,7 +141,7 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, interested i
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        CERTS                                   ║ -->
-<!-- ╚════════════════════════════════════════════════════════════╝ -->
+<!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
 ## &nbsp;🏅&nbsp; Certifications
 
