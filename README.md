@@ -91,7 +91,7 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, most drawn t
 **Languages & Core**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,bash,mysql,git&perline=10" height="46" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,bash,html,css,js,mysql,git&perline=10" height="46" />
 </p>
 
 **Security & Systems**
@@ -106,6 +106,8 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, most drawn t
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" />
   <img src="https://img.shields.io/badge/Snort_/_Suricata-D71920?style=flat-square&logo=snort&logoColor=white" />
   <img src="https://img.shields.io/badge/Bandit-262626?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" />
   <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
 </p>
