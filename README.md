@@ -29,8 +29,8 @@
 Status:       BS Cybersecurity, HITEC University (2024–2028)
 Focus:        Blue Team — Threat Detection · Incident Response · Digital Forensics
 Foundation:   Networking (CCNA ITN) · Python · Linux
-Internships:  CodeAlpha (Cyber Security)
-Now:          Building security projects · Open to opportunities
+Internships:  CodeAlpha · Arch Technologies (Cyber Security)
+Now:          Building hands-on security projects · Open to opportunities
 Location:     Wah Cantt, Pakistan
 Mindset:      "Learn it, build it, document it."
 ```
@@ -104,7 +104,6 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, most drawn t
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Scapy-2C5BB4?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Snort_/_Suricata-D71920?style=flat-square&logo=snort&logoColor=white" />
   <img src="https://img.shields.io/badge/Bandit-262626?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" />
@@ -118,16 +117,15 @@ I'm a **second-year BS Cybersecurity student** at HITEC University, most drawn t
 
 ## &nbsp;🧩&nbsp; Projects
 
-> Hands-on security projects, each documented with its methodology and findings as it's completed.
+> Hands-on security projects, each documented with its methodology and findings.
 
-- **📱 [App Rating Prediction: ML Pipeline](https://github.com/Umme-Farwaa/App-Rating-Prediction-ML)** — end-to-end scikit-learn pipeline on 10,000+ Google Play apps; Random Forest best at MAE 0.31 *(completed, team project)*
-- **🔌 [Network Packet Sniffer](https://github.com/Umme-Farwaa/CodeAlpha_Network_Sniffer)** — Python/Scapy tool that captures and decodes live traffic, verified against Wireshark *(completed)*
-- **🎣 [Phishing Awareness Training Module](https://github.com/Umme-Farwaa/CodeAlpha_Phishing_Awareness)** · [Live demo ↗](https://umme-farwaa.github.io/CodeAlpha_Phishing_Awareness/) — interactive web module with a red-flag email exercise and a scored quiz *(completed)*
-- **🧾 [Secure Code Review](https://github.com/Umme-Farwaa/CodeAlpha_Secure_Coding_Review)** — Bandit + manual review of a Flask app; 12 findings fixed, Bandit issues 10 → 0 *(completed)*
-- **📡 Network IDS** — detection rules with Snort / Suricata *(planned)*
+- **📱 [App Rating Prediction: ML Pipeline](https://github.com/Umme-Farwaa/App-Rating-Prediction-ML)** — end-to-end scikit-learn pipeline on 10,000+ Google Play apps; Random Forest best at MAE 0.31 *(team project)*
+- **🔌 [Network Packet Sniffer](https://github.com/Umme-Farwaa/CodeAlpha_Network_Sniffer)** — Python/Scapy tool that captures and decodes live traffic, verified against Wireshark *(CodeAlpha)*
+- **🎣 [Phishing Awareness Training Module](https://github.com/Umme-Farwaa/CodeAlpha_Phishing_Awareness)** · [Live demo ↗](https://umme-farwaa.github.io/CodeAlpha_Phishing_Awareness/) — interactive web module with a red-flag email exercise and a scored quiz *(CodeAlpha)*
+- **🧾 [Secure Code Review](https://github.com/Umme-Farwaa/CodeAlpha_Secure_Coding_Review)** — Bandit + manual review of a Flask app; 12 findings fixed, Bandit issues 10 → 0 *(CodeAlpha)*
 - **🤖 [Artificial Intelligence Labs](https://github.com/Umme-Farwaa/AI-LABS)** — Python lab work from my HITEC AI course *(coursework)*
 
-<sub>Each project links to its repository and write-up as it's completed. More on my [portfolio](https://umme-farwaa.github.io).</sub>
+<sub>Each project links to its repository and full write-up. More on my [portfolio](https://umme-farwaa.github.io).</sub>
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                        STATS                                   ║ -->
